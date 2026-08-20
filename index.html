@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>ZIN LABAN — Taste the Royal Sweetness of Egypt</title>
+<meta name="description" content="Zin Laban — Taste the Royal Sweetness of Egypt.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,450;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preload" as="image" href="assets/mascot/mascot.png">
+<link rel="preload" as="image" href="assets/logo/logo-mark-blue.png">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="currentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3FB6F0"/>
+      <stop offset="100%" stop-color="#0A5C93"/>
+    </linearGradient>
+  </defs>
+</svg>
+
+<!-- =====================================================
+     SPLASH / LOADER
+===================================================== -->
+<div id="splash" class="splash" aria-hidden="true">
+  <div class="splash__inner">
+    <img class="splash__logo" src="assets/logo/logo-mark-white.png" alt="" width="90" height="81">
+    <h1 class="splash__title">ZIN LABAN</h1>
+    <p class="splash__tagline">Taste the Royal Sweetness of Egypt</p>
+    <div class="splash__bar"><span class="splash__bar-fill"></span></div>
+  </div>
+</div>
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+<header class="site-header" id="siteHeader">
+  <div class="site-header__inner">
+    <a href="#top" class="brand-mark" aria-label="Zin Laban — home">
+      <img src="assets/logo/logo-mark-blue.png" alt="Zin Laban" width="40" height="40">
+      <span class="brand-mark__text">Zin&nbsp;Laban</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <ul>
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#products">Our Products</a></li>
+        <li><a href="#nature">Our Nature</a></li>
+        <li><a href="#locator">Store Locator</a></li>
+      </ul>
+    </nav>
+
+    <a href="#products" class="btn btn--pill btn--nav">Our Menu</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-hidden="true">
+  <img class="mobile-nav__mascot" src="assets/mascot/mascot.png" alt="" width="130">
+  <nav aria-label="Mobile">
+    <ul>
+      <li><a href="#top" data-nav>Home</a></li>
+      <li><a href="#story" data-nav>Our Story</a></li>
+      <li><a href="#products" data-nav>Our Products</a></li>
+      <li><a href="#nature" data-nav>Our Nature</a></li>
+      <li><a href="#locator" data-nav>Store Locator</a></li>
+      <li><a href="#products" data-nav class="mobile-nav__cta">Our Menu</a></li>
+    </ul>
+  </nav>
+</div>
+
+<main id="top">
+
+  <!-- =====================================================
+       HERO
+  ===================================================== -->
+  <section class="hero" id="hero">
+    <div class="hero__rings" aria-hidden="true">
+      <svg viewBox="0 0 900 900">
+        <circle cx="450" cy="450" r="430" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.14"/>
+        <circle cx="450" cy="450" r="330" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.18"/>
+        <circle cx="450" cy="450" r="230" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.22"/>
+        <circle cx="450" cy="450" r="130" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.26"/>
+      </svg>
+    </div>
+
+    <div class="hero__grid">
+      <div class="hero__content">
+        <p class="pill-tag" data-reveal>Zin Laban</p>
+        <h1 class="hero__title">
+          <span class="hero__title-row hero__title-row--light" data-reveal>Taste the</span>
+          <span class="hero__title-row hero__title-row--light" data-reveal>Royal Sweetness</span>
+          <span class="hero__title-row hero__title-row--bold" data-reveal>ZIN LABAN</span>
+        </h1>
+
+        <div class="hero__actions" data-reveal>
+          <button class="icon-btn" id="heroMenuBtn" aria-label="Open menu">
+            <span></span><span></span><span></span>
+          </button>
+          <a href="#products" class="btn btn--pill btn--primary">Our Menu</a>
+        </div>
+      </div>
+
+      <div class="hero__visual" data-reveal-mascot>
+        <img src="assets/mascot/mascot.png" alt="The Zin Laban penguin mascot holding a spoonful of dessert" width="1156" height="1278">
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       OUR STORY
+  ===================================================== -->
+  <section class="story" id="story">
+    <div class="story__grid">
+      <div class="img-frame img-frame--story" data-placeholder="assets/story/story-brand.jpg" data-reveal>
+        <span class="img-frame__label">STORY IMAGE<br>assets/story/story-brand.jpg</span>
+      </div>
+
+      <div class="story__text">
+        <p class="eyebrow" data-reveal>Our Story</p>
+        <h2 class="story__heading" data-reveal>A taste inspired by the royal sweetness of Egypt.</h2>
+        <p class="story__paragraph" data-reveal>
+          <!-- REPLACE: final brand story copy goes here -->
+          [ INSERT BRAND STORY HERE — a short paragraph on Zin Laban's origin, craft, and character. Replace this placeholder with the approved copy. ]
+        </p>
+        <p class="story__accent" data-reveal>Come <em>Taste</em> the Magic!</p>
+      </div>
+    </div>
+    <div class="ring-decor ring-decor--story" aria-hidden="true">
+      <svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="140" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.18"/><circle cx="150" cy="150" r="100" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.22"/></svg>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       OUR PRODUCTS
+  ===================================================== -->
+  <section class="products" id="products">
+    <div class="products__head">
+      <p class="eyebrow" data-reveal>Our Products</p>
+      <h2 data-reveal>A preview of the catalogue.</h2>
+      <p class="products__sub" data-reveal>
+        <!-- REPLACE: editable intro line -->
+        [ Insert a short intro line about the collection here. ]
+      </p>
+    </div>
+
+    <div class="products__grid" id="productsGrid">
+      <!-- Cards are generated from the `products` array in script.js -->
+    </div>
+  </section>
+
+  <!-- =====================================================
+       OUR NATURE
+  ===================================================== -->
+  <section class="nature" id="nature">
+    <p class="eyebrow" data-reveal>Our Nature</p>
+    <h2 class="nature__heading" data-reveal><!-- REPLACE: editable subheading -->What makes us unique</h2>
+
+    <div class="nature__grid">
+      <ul class="nature__list" data-reveal>
+        <li><span class="nature__num">01</span><div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div></li>
+        <li><span class="nature__num">02</span><div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div></li>
+        <li><span class="nature__num">03</span><div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div></li>
+      </ul>
+
+      <div class="nature__center" data-reveal>
+        <div class="img-frame img-frame--round" data-placeholder="assets/gallery/nature.jpg">
+          <span class="img-frame__label">GALLERY IMAGE<br>assets/gallery/nature.jpg</span>
+        </div>
+        <div class="nature__callout">
+          <span class="nature__num">04</span>
+          <div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div>
+        </div>
+      </div>
+
+      <ul class="nature__list" data-reveal>
+        <li><span class="nature__num">05</span><div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div></li>
+        <li><span class="nature__num">06</span><div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div></li>
+        <li><span class="nature__num">07</span><div><p class="nature__title">[ Pillar title ]</p><p class="nature__desc">[ Insert description here. ]</p></div></li>
+      </ul>
+    </div>
+    <div class="ring-decor ring-decor--nature" aria-hidden="true">
+      <svg viewBox="0 0 300 300"><circle cx="150" cy="150" r="140" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.16"/><circle cx="150" cy="150" r="100" fill="none" stroke="var(--royal)" stroke-width="1" opacity="0.2"/></svg>
+    </div>
+  </section>
+
+  <!-- =====================================================
+       STORE LOCATOR
+  ===================================================== -->
+  <section class="locator" id="locator">
+    <p class="eyebrow" data-reveal>Store Locator</p>
+    <h2 data-reveal>Search for a Zin Laban store near you.</h2>
+
+    <form class="locator__search" id="locatorSearch" data-reveal>
+      <select id="locatorRegion" aria-label="Filter by region">
+        <option value="">All regions</option>
+        <!-- Options populated from the `branches` array in script.js -->
+      </select>
+      <input type="text" id="locatorKeyword" placeholder="Search by city or store name" aria-label="Search by city or store name">
+      <button type="submit" class="btn btn--pill btn--primary">Search</button>
+    </form>
+
+    <div class="locator__tabs" data-reveal>
+      <span class="btn btn--pill btn--primary btn--static">Our Branches</span>
+    </div>
+
+    <div id="locatorResults" class="locator__results">
+      <!-- Branch groups are generated from the `branches` array in script.js -->
+    </div>
+  </section>
+
+</main>
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+<footer class="site-footer">
+  <div class="site-footer__top">
+    <div class="site-footer__brand">
+      <img src="assets/logo/logo-mark-white.png" alt="Zin Laban" width="52" height="47">
+      <div>
+        <p class="site-footer__brand-name">ZIN LABAN</p>
+        <p class="site-footer__brand-sub">Taste the Royal Sweetness of Egypt</p>
+      </div>
+    </div>
+
+    <nav class="site-footer__nav" aria-label="Footer">
+      <a href="#story">Our Story</a>
+      <a href="#products">Our Products</a>
+      <a href="#nature">Our Nature</a>
+      <a href="#locator">Store Locator</a>
+    </nav>
+
+    <div class="site-footer__social">
+      <!-- REPLACE: real social links -->
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="WhatsApp">WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="site-footer__bottom">
+    <p><!-- REPLACE: contact / address placeholder --> [ CONTACT INFORMATION PLACEHOLDER ]</p>
+    <p>&copy; <span id="year"></span> Zin Laban. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
